@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="eva1_4 empleo"/>
+        <attribute name="authors" value="leona"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-27 04:49:46 p. m."/>
+        <attribute name="created" value="bGVvbmE7TEFNQUNMRU87MjAyNS0wOC0yNzswNDozOTowMCBwLiBtLjsyNTc1"/>
+        <attribute name="edited" value="bGVvbmE7TEFNQUNMRU87MjAyNS0wOC0yNzswNDo0OTo0NiBwLiBtLjsxOzI2OTQ="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;empleo: &quot;" newline="False"/>
+            <output expression="&quot;jugador de nfl&quot;" newline="True"/>
+            <output expression="&quot;salario: &quot;" newline="False"/>
+            <output expression="&quot;$500k anuales&quot;" newline="True"/>
+            <output expression="&quot;horas semanales: &quot;" newline="False"/>
+            <output expression="&quot;13 horas&quot;" newline="True"/>
+            <output expression="&quot;requiere ingles?: &quot;" newline="False"/>
+            <output expression="&quot;true&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

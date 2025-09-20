@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="eva1_9_captura"/>
+        <attribute name="authors" value="leona"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-03 04:21:30 p. m."/>
+        <attribute name="created" value="bGVvbmE7TEFNQUNMRU87MjAyNS0wOS0wMzswNDoxNToyNSBwLiBtLjsyNTcx"/>
+        <attribute name="edited" value="bGVvbmE7TEFNQUNMRU87MjAyNS0wOS0wMzswNDoyMTozMCBwLiBtLjsxOzI2NzI="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nombre" type="String" array="False" size=""/>
+            <output expression="&quot;introduce tu nombre completo&quot;" newline="True"/>
+            <input variable="nombre"/>
+            <output expression="&quot;el nombre capturado es: &quot;" newline="False"/>
+            <output expression="nombre" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

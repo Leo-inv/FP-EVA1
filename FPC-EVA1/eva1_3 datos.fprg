@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="eva1_3 datos"/>
+        <attribute name="authors" value="leona"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-27 04:31:32 p. m."/>
+        <attribute name="created" value="bGVvbmE7TEFNQUNMRU87MjAyNS0wOC0yNzswNDoxNTowMyBwLiBtLjsyNTcy"/>
+        <attribute name="edited" value="bGVvbmE7TEFNQUNMRU87MjAyNS0wOC0yNzswNDozMTozMiBwLiBtLjsxOzI2ODA="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;nombre del estudiante&quot;" newline="False"/>
+            <output expression="&quot;leonardo bustillos&quot;" newline="True"/>
+            <output expression="&quot;numero de control&quot;" newline="False"/>
+            <output expression="25550862" newline="True"/>
+            <output expression="&quot;edad&quot;" newline="False"/>
+            <output expression="19" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

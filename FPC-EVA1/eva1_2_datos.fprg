@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="eva1_2_datos"/>
+        <attribute name="authors" value="leona"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-26 04:29:09 p. m."/>
+        <attribute name="created" value="bGVvbmE7TEFNQUNMRU87MjAyNS0wOC0yNjswNDoyMzoxNyBwLiBtLjsyNTc1"/>
+        <attribute name="edited" value="bGVvbmE7TEFNQUNMRU87MjAyNS0wOC0yNjswNDoyOTowOSBwLiBtLjsxOzI2OTA="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;leonardo bustillos&quot;" newline="True"/>
+            <output expression="1000" newline="True"/>
+            <output expression="52.3" newline="True"/>
+            <output expression="true" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
